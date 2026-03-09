@@ -1,0 +1,55 @@
+name: alu_8bit
+description: >
+  An 8-bit Arithmetic Logic Unit supporting ADD, SUB, AND, OR, XOR, NOT,
+  shift-left, and shift-right operations. Single-cycle execution.
+  Carry/borrow flag output. Overflow detection.
+
+target_frequency_mhz: 200
+word_width_bits: 8
+
+operations:
+  - ADD
+  - SUB
+  - AND
+  - OR
+  - XOR
+  - NOT
+  - SHL
+  - SHR
+
+interfaces:
+  - name: a
+    direction: input
+    width: 8
+  - name: b
+    direction: input
+    width: 8
+  - name: op
+    direction: input
+    width: 3
+    encoding:
+      "000": ADD
+      "001": SUB
+      "010": AND
+      "011": OR
+      "100": XOR
+      "101": NOT
+      "110": SHL
+      "111": SHR
+  - name: result
+    direction: output
+    width: 8
+  - name: carry
+    direction: output
+    width: 1
+  - name: overflow
+    direction: output
+    width: 1
+  - name: zero
+    direction: output
+    width: 1
+
+sva_properties:
+  - "Zero flag asserted when result == 0"
+  - "Overflow detected on signed add/sub"
+  - "Carry propagated correctly on unsigned add"

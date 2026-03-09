@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.eggs/
+
+# Env & secrets
+.env
+*.key
+*.pem
+
+# Data & outputs (large files — track with Git LFS if needed)
+data/
+outputs/
+*.gds
+*.gdsii
+*.oas
+*.def
+*.lef
+*.spef
+*.lib
+*.db
+*.v.gz
+
+# EDA tool logs & temp files
+*.log
+*.rpt
+*.drc
+*.lvs
+*.tmp
+run_*/
+work/
+aiger_*/
+*.aag
+*.aig
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage & test artifacts
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ChromaDB persist
+chroma/
